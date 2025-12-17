@@ -1,0 +1,7 @@
+numpy
+pandas
+scikit-learn
+joblib
+streamlit
+beautifulsoup4
+nltk
